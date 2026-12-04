@@ -10,7 +10,9 @@ dependencies = [
     "langchain>=0.3.27",
     "langchain-openai>=0.3.31",
     "langchain-pinecone>=0.2.11",
+    "langchain-text-splitters>=1.2.0",
     "langchain-unstructured>=1.0.1",
+    "pinecone>=7.3.0",
     "python-dotenv>=1.1.1",
     "unstructured>=0.23.1",
 ]
